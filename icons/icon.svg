@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="114" fill="#1e8f72"/>
+  <text
+    x="256" y="336"
+    text-anchor="middle"
+    font-family="-apple-system, 'Segoe UI', system-ui, sans-serif"
+    font-size="268"
+    font-weight="200"
+    fill="#f0fdfb"
+    letter-spacing="-6">0</text>
+</svg>
